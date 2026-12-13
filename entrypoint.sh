@@ -30,7 +30,7 @@ cat > /tmp/xray.json <<EOF
       },
       "streamSettings": {
         "network": "xhttp",
-        "xhttpSettings": { "path": "${WS_PATH}", "mode": "packet-up" }
+        "xhttpSettings": { "path": "${WS_PATH}", "mode": "stream-up" }
       }
     }
   ],
